@@ -1,9 +1,9 @@
-#  Cronos Educação
+# ⏳ Cronos Educação
 
 Sistema web de gestão escolar desenvolvido para criar, organizar e imprimir grades de horários de turmas e professores no **Padrão Oficial Vida Viva**.
 
 ## 🔗 Acesse o projeto
-[Clique aqui para acessar o Cronos Educação online]([https://github.io](https://sanley1980.github.io/cronos-educacao/))
+[Clique aqui para acessar o Cronos Educação online](https://sanley1980.github.io/cronos-educacao/)
 
 ## ✨ Funcionalidades
 
