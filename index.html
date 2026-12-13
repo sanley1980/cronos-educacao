@@ -15,9 +15,9 @@
     --text-muted: #94A3B8;
     --border-subtle: #E2E8F0;
     --border-strong: #CBD5E1;
-    --brand-primary: #F59E0B;
-    --brand-hover: #D97706;
-    --brand-soft: #FEF3C7;
+    --brand-primary: #E59A00;
+    --brand-hover: #C88400;
+    --brand-soft: #FFF4DC;
     --danger: #EF4444;
     --danger-soft: #FEE2E2;
     --success: #10B981;
@@ -34,7 +34,7 @@
   }
 
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: Verdana, Tahoma, sans-serif;
     background-color: var(--bg-app);
     color: var(--text-primary);
     margin: 0;
@@ -66,15 +66,14 @@
   .brand-logo {
     width: 34px;
     height: 34px;
-    background: linear-gradient(135deg, #F59E0B, #EA580C);
+    background: #E59A00;
     border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: 800;
     font-size: 16px;
-    color: #FFFFFF;
-    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4);
+    color: #000000;
   }
 
   .brand-text h1 {
@@ -116,8 +115,9 @@
     border: none;
     border-radius: var(--radius-md);
     color: #CBD5E1;
-    font-size: 13.5px;
+    font-size: 12.5px;
     font-weight: 500;
+    font-family: Verdana, Tahoma, sans-serif;
     text-align: left;
     cursor: pointer;
     transition: all 0.15s ease;
@@ -136,21 +136,21 @@
   }
 
   .nav-item.active {
-    background-color: rgba(245, 158, 11, 0.14);
+    background-color: rgba(229, 154, 0, 0.18);
     color: #FBBF24;
     font-weight: 600;
   }
 
   .nav-item.active svg {
     opacity: 1;
-    color: #FBBF24;
+    color: #E59A00;
   }
 
   .sidebar-footer {
     margin-top: auto;
     padding: 16px;
     border-top: 1px solid #1E293B;
-    font-size: 11.5px;
+    font-size: 11px;
     color: #64748B;
   }
 
@@ -180,7 +180,7 @@
   }
 
   .topbar-title {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 700;
     color: var(--text-primary);
     margin: 0;
@@ -198,7 +198,7 @@
     gap: 5px;
     padding: 4px 10px;
     border-radius: 999px;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
     background: #F8FAFC;
     border: 1px solid var(--border-subtle);
@@ -207,8 +207,8 @@
 
   .badge-brand {
     background: var(--brand-soft);
-    border-color: #FDE68A;
-    color: #92400E;
+    border-color: #E59A00;
+    color: #000000;
   }
 
   .content-area {
@@ -259,7 +259,7 @@
   }
 
   .card-header p {
-    font-size: 13px;
+    font-size: 12px;
     color: var(--text-secondary);
     margin: 4px 0 0;
   }
@@ -280,7 +280,7 @@
   }
 
   .form-group label {
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 600;
     color: var(--text-secondary);
   }
@@ -288,7 +288,8 @@
   input[type="text"], select {
     height: 38px;
     padding: 0 12px;
-    font-size: 13.5px;
+    font-size: 12.5px;
+    font-family: Verdana, Tahoma, sans-serif;
     color: var(--text-primary);
     background: #FFFFFF;
     border: 1px solid var(--border-strong);
@@ -314,7 +315,8 @@
 
   .seg-btn {
     padding: 6px 12px;
-    font-size: 12.5px;
+    font-size: 12px;
+    font-family: Verdana, Tahoma, sans-serif;
     font-weight: 500;
     color: var(--text-secondary);
     background: transparent;
@@ -327,7 +329,7 @@
   .seg-btn.active {
     background: #FFFFFF;
     color: var(--text-primary);
-    font-weight: 600;
+    font-weight: 700;
     box-shadow: var(--shadow-sm);
   }
 
@@ -335,7 +337,8 @@
   .btn {
     height: 38px;
     padding: 0 16px;
-    font-size: 13.5px;
+    font-size: 12.5px;
+    font-family: Verdana, Tahoma, sans-serif;
     font-weight: 600;
     border-radius: var(--radius-md);
     border: 1px solid transparent;
@@ -363,12 +366,12 @@
 
   .btn-brand {
     background: var(--brand-primary);
-    color: #0F172A;
+    color: #000000;
   }
 
   .btn-brand:hover {
     background: var(--brand-hover);
-    color: #FFFFFF;
+    color: #000000;
   }
 
   .btn-outline {
@@ -386,7 +389,7 @@
     color: var(--danger);
     height: 30px;
     padding: 0 10px;
-    font-size: 12.5px;
+    font-size: 12px;
   }
 
   .btn-danger-ghost:hover {
@@ -397,7 +400,7 @@
   .sys-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 13.5px;
+    font-size: 12.5px;
   }
 
   .sys-table th {
@@ -405,7 +408,7 @@
     padding: 11px 16px;
     background: #F8FAFC;
     color: var(--text-secondary);
-    font-size: 11.5px;
+    font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
@@ -436,49 +439,77 @@
     border: 1px solid var(--border-subtle);
     border-left: 3px solid var(--brand-primary);
     border-radius: var(--radius-md);
-    font-size: 13px;
+    font-size: 12px;
     color: var(--text-secondary);
     margin-top: 16px;
   }
 
   /* =========================================================
-     ÁREA DO HORÁRIO (PADRÃO VIDA VIVA - FONTE TAHOMA PRESERVADA)
+     PLANILHA OFICIAL: PRETO (#000000), BRANCO (#FFFFFF),
+     LARANJADO (#E59A00) E TONS DE CINZA (MODO P/B)
+     FONTE: VERDANA / TAHOMA
      ========================================================= */
   .schedule-sheet-wrapper {
     background: #FFFFFF;
-    padding: 20px;
+    padding: 12px;
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-md);
     overflow-x: auto;
   }
 
+  .vida-viva-sheet,
+  .vida-viva-sheet th,
+  .vida-viva-sheet td {
+    font-family: Verdana, Tahoma, sans-serif !important;
+    color: #000000 !important;
+  }
+
   .vida-viva-sheet {
-    font-family: Tahoma, Geneva, Verdana, sans-serif !important;
     width: 100%;
     border-collapse: collapse;
-    color: #000000;
+    table-layout: fixed;
+    background-color: #FFFFFF;
   }
 
-  .vida-viva-header {
-    background: linear-gradient(90deg, #F59E0B, #FBBF24);
-    color: #000000;
-    font-weight: bold;
-    font-size: 15px;
-    padding: 10px 14px;
+  .vida-viva-turma-row td.turma-cell-orange {
+    background-color: #E59A00 !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    font-size: 11.5px;
+    padding: 6px 10px;
     border: 1.5px solid #000000;
-    border-bottom: none;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-family: Tahoma, Geneva, Verdana, sans-serif !important;
+    text-align: left !important;
   }
 
-  .vida-viva-sheet th {
-    background-color: #FDE68A;
-    color: #000000;
+  .vida-viva-sheet th.col-horarios {
+    background-color: #E59A00 !important;
+    color: #000000 !important;
     font-weight: bold;
-    font-size: 12px;
-    padding: 8px 6px;
+    font-size: 10.5px;
+    padding: 7px 6px;
+    border: 1.5px solid #000000;
+    text-align: center;
+    text-transform: uppercase;
+    width: 122px;
+  }
+
+  .vida-viva-sheet th.col-aula-head {
+    background-color: #E59A00 !important;
+    color: #000000 !important;
+    font-weight: bold;
+    font-size: 10.5px;
+    padding: 7px 4px;
+    border: 1.5px solid #000000;
+    text-align: center;
+    width: 72px;
+  }
+
+  .vida-viva-sheet th.col-dia {
+    background-color: #E59A00 !important;
+    color: #000000 !important;
+    font-weight: bold;
+    font-size: 10.5px;
+    padding: 7px 6px;
     border: 1.5px solid #000000;
     text-align: center;
     text-transform: uppercase;
@@ -486,63 +517,102 @@
 
   .vida-viva-sheet td {
     border: 1.5px solid #000000;
-    padding: 6px;
+    padding: 4px 5px;
     text-align: center;
-    font-size: 11.5px;
+    font-size: 10px;
+    line-height: 1.25;
     vertical-align: middle;
-    height: 46px;
+    height: 44px;
+    background-color: #FFFFFF !important;
+    word-wrap: break-word;
   }
 
   .vida-viva-sheet td.col-time {
-    background-color: #FEF3C7;
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
     font-weight: bold;
-    width: 110px;
-    font-size: 11px;
+    font-size: 10px;
   }
 
   .vida-viva-sheet td.col-label {
-    background-color: #FFFBEB;
+    background-color: #E59A00 !important;
+    color: #000000 !important;
     font-weight: bold;
-    width: 85px;
-    font-size: 11px;
+    font-size: 10px;
   }
 
-  .vida-viva-sheet tr.row-intervalo td {
-    background-color: #F59E0B;
-    color: #000000;
+  .vida-viva-sheet tr.row-intervalo td.col-time {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
     font-weight: bold;
-    height: 28px;
-    letter-spacing: 1px;
+    font-size: 10px;
+    height: 26px;
+  }
+
+  .vida-viva-sheet tr.row-intervalo td.col-intervalo-bar {
+    background-color: #E59A00 !important;
+    color: #000000 !important;
+    font-weight: bold;
+    font-size: 10.5px;
+    height: 26px;
+    letter-spacing: 0.5px;
+    text-align: center;
+  }
+
+  /* MODO P/B: CONVERSÃO PARA TONS DE CINZA */
+  .vida-viva-sheet.pb-mode .vida-viva-turma-row td.turma-cell-orange,
+  .vida-viva-sheet.pb-mode th.col-horarios,
+  .vida-viva-sheet.pb-mode th.col-aula-head,
+  .vida-viva-sheet.pb-mode th.col-dia,
+  .vida-viva-sheet.pb-mode tr.row-intervalo td.col-intervalo-bar {
+    background-color: #C8C8C8 !important;
+    color: #000000 !important;
+  }
+
+  .vida-viva-sheet.pb-mode td.col-label {
+    background-color: #DCDCDC !important;
+    color: #000000 !important;
+  }
+
+  .vida-viva-sheet.pb-mode td.col-time,
+  .vida-viva-sheet.pb-mode tr.row-intervalo td.col-time {
+    background-color: #F2F2F2 !important;
+    color: #000000 !important;
+  }
+
+  .vida-viva-sheet.pb-mode td {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
   }
 
   .editable-cell {
     cursor: pointer;
-    transition: background-color 0.12s;
+    transition: outline 0.1s;
   }
 
   .editable-cell:hover {
-    background-color: #FEF3C7 !important;
-    outline: 2px solid #D97706;
+    outline: 2px solid #000000;
     outline-offset: -2px;
   }
 
   .cell-subject {
     font-weight: bold;
-    font-size: 12px;
+    font-size: 10px;
     display: block;
     color: #000000;
   }
 
   .cell-teacher {
-    font-size: 10.5px;
-    color: #333333;
+    font-weight: bold;
+    font-size: 9.5px;
+    color: #000000;
     display: block;
-    margin-top: 2px;
+    margin-top: 1px;
   }
 
   .cell-empty {
-    color: #9CA3AF;
-    font-size: 11px;
+    color: #000000;
+    font-size: 10px;
   }
 
   /* CHECKLIST DE IMPRESSÃO */
@@ -562,13 +632,13 @@
     border-radius: var(--radius-md);
     background: #FFFFFF;
     cursor: pointer;
-    font-size: 13.5px;
+    font-size: 12.5px;
     font-weight: 500;
   }
 
   .print-check-item:hover {
     border-color: var(--brand-primary);
-    background: #FFFBEB;
+    background: var(--brand-soft);
   }
 
   /* MODAL ELITE */
@@ -644,7 +714,7 @@
     color: #FFFFFF;
     padding: 12px 18px;
     border-radius: var(--radius-md);
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 500;
     box-shadow: var(--shadow-lg);
     display: flex;
@@ -668,13 +738,23 @@
     background: var(--success);
   }
 
-  /* PRINT STYLES */
+  /* PRINT STYLES (2 POR FOLHA A4 - VERDANA / TAHOMA) */
   @media print {
+    @page {
+      size: A4 portrait;
+      margin: 8mm;
+    }
     .sidebar, .topbar, .no-print, .info-banner {
       display: none !important;
     }
-    body {
+    body, .vida-viva-sheet, .vida-viva-sheet td, .vida-viva-sheet th {
+      font-family: Verdana, Tahoma, sans-serif !important;
+      color: #000000 !important;
       background: #FFFFFF;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    body {
       display: block;
     }
     .content-area {
@@ -690,10 +770,52 @@
     .print-2-per-page {
       display: flex;
       flex-direction: column;
-      gap: 24px;
+      gap: 14px;
+    }
+    .print-2-per-page .card {
+      margin-bottom: 0 !important;
+      padding: 0 !important;
     }
     .print-sheet-block {
       page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .print-2-per-page > .card:nth-child(2n) {
+      page-break-after: always;
+      break-after: page;
+    }
+    .print-2-per-page > .card:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+    .vida-viva-turma-row td.turma-cell-orange {
+      font-size: 10px;
+      padding: 4px 8px;
+      text-align: left !important;
+      font-weight: bold !important;
+    }
+    .vida-viva-sheet th.col-horarios,
+    .vida-viva-sheet th.col-aula-head,
+    .vida-viva-sheet th.col-dia {
+      font-size: 9px;
+      padding: 4px 3px;
+    }
+    .vida-viva-sheet td {
+      height: 30px;
+      padding: 2px 3px;
+      font-size: 8.5px;
+    }
+    .cell-subject {
+      font-size: 8.5px;
+    }
+    .cell-teacher {
+      font-size: 8px;
+    }
+    .vida-viva-sheet tr.row-intervalo td.col-time,
+    .vida-viva-sheet tr.row-intervalo td.col-intervalo-bar {
+      height: 18px;
+      font-size: 9px;
+      padding: 1px 4px;
     }
   }
 </style>
@@ -762,11 +884,15 @@
       <div class="topbar-left">
         <h2 class="topbar-title" id="page-heading">1. Grade da Turma</h2>
         <div class="topbar-badges">
-          <span class="badge">Fonte: Tahoma</span>
-          <span class="badge badge-brand">Modo: Colorido (Amarelo/Laranja)</span>
+          <span class="badge">Fonte: Verdana / Tahoma</span>
+          <span class="badge badge-brand" id="topbar-mode-badge">Modo: Colorido</span>
         </div>
       </div>
-      <div>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div class="segmented-group" id="sheet-mode-pills">
+          <button class="seg-btn active" id="btn-mode-color" onclick="setSheetMode('color')">Colorido</button>
+          <button class="seg-btn" id="btn-mode-pb" onclick="setSheetMode('pb')">P/B</button>
+        </div>
         <button class="btn btn-brand" onclick="window.print()">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
           Imprimir / Salvar PDF
@@ -829,7 +955,7 @@
           <div class="card-header">
             <div>
               <h2>Impressão em Lote (2 por Folha A4)</h2>
-              <p>Selecione os horários que entrarão na folha de impressão (ajustado automaticamente para caber no mínimo 2 horários por página A4).</p>
+              <p>Selecione os horários que entrarão na folha de impressão (ajustado para 2 horários por página A4 em fonte Verdana/Tahoma).</p>
             </div>
             <button class="btn btn-brand" onclick="window.print()">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
@@ -869,7 +995,7 @@
           </div>
           <div class="toolbar-row">
             <div class="form-group">
-              <label for="input-nova-turma">Série / Turma (ex: 9º ano A)</label>
+              <label for="input-nova-turma">Série / Ano / Turma (ex: 9º ano A)</label>
               <input type="text" id="input-nova-turma" placeholder="Ex: 9º ano A">
             </div>
             <div class="form-group">
@@ -877,8 +1003,8 @@
               <select id="select-qtd-aulas-turma">
                 <option value="3">3 aulas</option>
                 <option value="4">4 aulas</option>
-                <option value="5" selected>5 aulas</option>
-                <option value="6">6 aulas</option>
+                <option value="5">5 aulas</option>
+                <option value="6" selected>6 aulas</option>
               </select>
             </div>
             <button class="btn btn-primary" onclick="addTurma()">Adicionar Turma</button>
@@ -892,7 +1018,7 @@
           <table class="sys-table">
             <thead>
               <tr>
-                <th>Série / Turma</th>
+                <th>Série / Ano / Turma</th>
                 <th>Qtd. Aulas</th>
                 <th style="width:120px;">Ações</th>
               </tr>
@@ -948,7 +1074,7 @@
           <div class="toolbar-row">
             <div class="form-group">
               <label for="input-novo-professor">Nome do Professor(a)</label>
-              <input type="text" id="input-novo-professor" placeholder="Ex: Prof. Carlos Silva">
+              <input type="text" id="input-novo-professor" placeholder="Ex: Carlos Silva">
             </div>
             <button class="btn btn-primary" onclick="addProfessor()">Adicionar Professor</button>
           </div>
@@ -988,7 +1114,7 @@
               </select>
             </div>
             <div class="form-group">
-              <label for="input-rotulo-tempo">Rótulo da Coluna 2 (ex: 1ª AULA)</label>
+              <label for="input-rotulo-tempo">Rótulo da Aula (ex: 1ª AULA)</label>
               <input type="text" id="input-rotulo-tempo" placeholder="1ª AULA">
             </div>
             <div class="form-group">
@@ -1027,7 +1153,7 @@
           <div class="card-header">
             <div>
               <h2>Salvar ou Compartilhar Banco de Dados da Escola</h2>
-              <p>Todas as alterações ficam salvas automaticamente neste navegador. Se quiser enviar os horários já montados para outro computador da escola, exporte o arquivo JSON abaixo e importe no outro aparelho.</p>
+              <p>Todas as alterações ficam salvas automaticamente neste navegador. Exporte o arquivo JSON para enviar a outro computador ou restaurar.</p>
             </div>
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
@@ -1041,7 +1167,7 @@
               <input type="file" id="import-file" accept=".json" style="display:none;" onchange="importBackup(event)">
             </label>
             <button class="btn btn-outline" onclick="restoreDefaultData()" style="margin-left:auto;">
-              Restaurar Exemplo Original (9º ano A)
+              Restaurar Exemplo da Foto (9º ano A)
             </button>
           </div>
         </div>
@@ -1088,45 +1214,77 @@
 
   const DEFAULT_DATA = {
     turmas: [
-      { id: "t1", nome: "9º ano A", aulasPorDia: 5 }
+      { id: "t1", nome: "9º ano A", aulasPorDia: 6 }
     ],
     materias: [
-      "Português", "Matemática", "História", "Geografia", "Ciências", "Inglês", "Artes", "Ed. Física"
+      "Sociologia", "Química", "Física", "Literatura", "Álgebra",
+      "Redação", "História", "Interpretação", "Ed. Física",
+      "Projeto de Vida -", "Geometria", "Inglês", "Geografia", "Eletiva: Escrita Criativa",
+      "Filosofia", "Biologia", "Gramática"
     ],
     professores: [
-      "Prof. Ana Paula", "Prof. Carlos", "Prof. Mariana", "Prof. Roberto", "Prof. Fernanda"
+      "Maria", "Elton", "Marcelo", "Ravena", "Valério",
+      "Stefanie", "Rodrigo", "Joel",
+      "Gardênia", "Mikael", "Aparecida", "Raoni", "Pedro",
+      "Nadson", "Janaína", "Arthur", "Felipe"
     ],
     tempos: [
       { id: "p1", tipo: "aula", rotulo: "1ª AULA", inicio: "13h10", fim: "14h00" },
       { id: "p2", tipo: "aula", rotulo: "2ª AULA", inicio: "14h00", fim: "14h50" },
       { id: "p3", tipo: "aula", rotulo: "3ª AULA", inicio: "14h50", fim: "15h40" },
-      { id: "int1", tipo: "intervalo", rotulo: "INTERVALO", inicio: "15h40", fim: "16h00" },
-      { id: "p4", tipo: "aula", rotulo: "4ª AULA", inicio: "16h00", fim: "16h50" },
-      { id: "p5", tipo: "aula", rotulo: "5ª AULA", inicio: "16h50", fim: "17h40" }
+      { id: "int1", tipo: "intervalo", rotulo: "INTERVALO", inicio: "15h40", fim: "16h05" },
+      { id: "p4", tipo: "aula", rotulo: "4ª AULA", inicio: "16h10", fim: "17h00" },
+      { id: "p5", tipo: "aula", rotulo: "5ª AULA", inicio: "17h00", fim: "17h45" },
+      { id: "p6", tipo: "aula", rotulo: "6ª AULA", inicio: "17h45", fim: "18h30" }
     ],
     grade: {
       "t1": {
-        "p1_0": { materia: "Português", professor: "Prof. Ana Paula" },
-        "p2_0": { materia: "Português", professor: "Prof. Ana Paula" },
-        "p3_0": { materia: "Matemática", professor: "Prof. Carlos" },
-        "p4_0": { materia: "História", professor: "Prof. Mariana" },
-        "p5_0": { materia: "Geografia", professor: "Prof. Roberto" },
-        "p1_1": { materia: "Matemática", professor: "Prof. Carlos" },
-        "p2_1": { materia: "Ciências", professor: "Prof. Fernanda" },
-        "p3_1": { materia: "Ciências", professor: "Prof. Fernanda" },
-        "p4_1": { materia: "Inglês", professor: "Prof. Ana Paula" },
-        "p5_1": { materia: "Artes", professor: "Prof. Mariana" }
+        "p1_0": { materia: "Sociologia", professor: "Maria" },
+        "p1_1": { materia: "Química", professor: "Elton" },
+        "p1_2": { materia: "Física", professor: "Marcelo" },
+        "p1_3": { materia: "Literatura", professor: "Ravena" },
+        "p1_4": { materia: "Álgebra", professor: "Valério" },
+
+        "p2_0": { materia: "Redação", professor: "Stefanie" },
+        "p2_1": { materia: "História", professor: "Rodrigo" },
+        "p2_2": { materia: "Redação", professor: "Stefanie" },
+        "p2_3": { materia: "Interpretação", professor: "Stefanie" },
+        "p2_4": { materia: "Ed. Física", professor: "Joel" },
+
+        "p3_0": { materia: "Projeto de Vida -", professor: "Gardênia" },
+        "p3_1": { materia: "Geometria", professor: "Mikael" },
+        "p3_2": { materia: "Inglês", professor: "Aparecida" },
+        "p3_3": { materia: "Geografia", professor: "Raoni" },
+        "p3_4": { materia: "Eletiva: Escrita Criativa", professor: "Pedro" },
+
+        "p4_0": { materia: "Álgebra", professor: "Valério" },
+        "p4_1": { materia: "Filosofia", professor: "Nadson" },
+        "p4_2": { materia: "Biologia", professor: "Janaína" },
+        "p4_3": { materia: "Geografia", professor: "Raoni" },
+        "p4_4": { materia: "Biologia", professor: "Janaína" },
+
+        "p5_0": { materia: "Álgebra", professor: "Valério" },
+        "p5_1": { materia: "Física", professor: "Marcelo" },
+        "p5_2": { materia: "Gramática", professor: "Stefanie" },
+        "p5_3": { materia: "Biologia", professor: "Janaína" },
+        "p5_4": { materia: "Química", professor: "Elton" },
+
+        "p6_0": { materia: "História", professor: "Rodrigo" },
+        "p6_1": { materia: "Geometria", professor: "Mikael" },
+        "p6_2": { materia: "Química", professor: "Arthur" },
+        "p6_3": { materia: "Física", professor: "Felipe" }
       }
     }
   };
 
-  let appData = JSON.parse(localStorage.getItem("vidaVivaHorariosDB")) || JSON.parse(JSON.stringify(DEFAULT_DATA));
+  let appData = JSON.parse(localStorage.getItem("vidaVivaHorariosDB_v9")) || JSON.parse(JSON.stringify(DEFAULT_DATA));
   let currentFilterAulas = "all";
   let currentPrintType = "turmas";
+  let currentSheetMode = "color";
   let editingContext = null;
 
   function saveData(msg = "Alterações salvas automaticamente") {
-    localStorage.setItem("vidaVivaHorariosDB", JSON.stringify(appData));
+    localStorage.setItem("vidaVivaHorariosDB_v9", JSON.stringify(appData));
     showToast(msg);
   }
 
@@ -1136,6 +1294,32 @@
     t.classList.add("show");
     clearTimeout(window._toastTimer);
     window._toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
+  }
+
+  function setSheetMode(mode) {
+    currentSheetMode = mode;
+    document.getElementById("btn-mode-color").classList.toggle("active", mode === "color");
+    document.getElementById("btn-mode-pb").classList.toggle("active", mode === "pb");
+    document.getElementById("topbar-mode-badge").textContent = mode === "pb" ? "Modo: P/B (Cinza)" : "Modo: Colorido";
+
+    const activeTab = document.querySelector(".tab-panel.active")?.id;
+    if (activeTab === "tab-turma") renderTurmaSchedule();
+    if (activeTab === "tab-professor") renderProfessorSchedule();
+    if (activeTab === "tab-imprimir") updatePrintPreview();
+  }
+
+  function getSheetClass() {
+    return currentSheetMode === "pb" ? "vida-viva-sheet pb-mode" : "vida-viva-sheet";
+  }
+
+  function formatLabelBreak(text) {
+    if (!text) return "";
+    return text.replace(" ", "<br>");
+  }
+
+  function formatProfParen(prof) {
+    if (!prof) return "";
+    return prof.startsWith("(") ? prof : `(${prof})`;
   }
 
   // NAVEGAÇÃO SIDEBAR
@@ -1193,7 +1377,7 @@
 
     document.getElementById("tbody-tempos").innerHTML = appData.tempos.map((tp, i) => `
       <tr>
-        <td>${tp.inicio} - ${tp.fim}</td>
+        <td>${tp.inicio} às ${tp.fim}</td>
         <td><strong>${tp.rotulo}</strong></td>
         <td>${tp.tipo === 'intervalo' ? 'Intervalo' : 'Aula Regular'}</td>
         <td><button class="btn btn-danger-ghost" onclick="removeTempo(${i})">Excluir</button></td>
@@ -1226,8 +1410,8 @@
         if (maxAulas !== "all" && aulaCounter >= Number(maxAulas)) return;
         rowsHTML += `
           <tr class="row-intervalo">
-            <td class="col-time">${tp.inicio} às ${tp.fim}</td>
-            <td colspan="6">${tp.rotulo}</td>
+            <td class="col-time">${tp.inicio} às<br>${tp.fim}</td>
+            <td class="col-intervalo-bar" colspan="6">${tp.rotulo}</td>
           </tr>
         `;
       } else {
@@ -1237,21 +1421,21 @@
         for (let d = 0; d < 5; d++) {
           const key = `${tp.id}_${d}`;
           const cell = gradeTurma[key];
-          const clickAttr = interactive ? `onclick="openEditModal('${turmaId}', '${tp.id}', ${d}, '${tp.rotulo} - ${DIAS[d]}')"` : "";
+          const clickAttr = interactive ? `onclick="openEditModal('${turmaId}', '${tp.id}', ${d}, '${turma.nome} - ${tp.rotulo} - ${DIAS[d]}')"` : "";
           const cls = interactive ? "editable-cell" : "";
           if (cell && (cell.materia || cell.professor)) {
             cols += `<td class="${cls}" ${clickAttr}>
               <span class="cell-subject">${cell.materia || ""}</span>
-              <span class="cell-teacher">${cell.professor || ""}</span>
+              <span class="cell-teacher">${formatProfParen(cell.professor)}</span>
             </td>`;
           } else {
-            cols += `<td class="${cls}" ${clickAttr}><span class="cell-empty">________</span></td>`;
+            cols += `<td class="${cls}" ${clickAttr}><span class="cell-empty"></span></td>`;
           }
         }
         rowsHTML += `
           <tr>
-            <td class="col-time">${tp.inicio} às ${tp.fim}</td>
-            <td class="col-label">${tp.rotulo}</td>
+            <td class="col-time">${tp.inicio} às<br>${tp.fim}</td>
+            <td class="col-label">${formatLabelBreak(tp.rotulo)}</td>
             ${cols}
           </tr>
         `;
@@ -1260,16 +1444,15 @@
 
     return `
       <div class="print-sheet-block">
-        <div class="vida-viva-header">
-          <span>HORÁRIO ESCOLAR - PADRÃO VIDA VIVA</span>
-          <span>TURMA: ${turma.nome.toUpperCase()}</span>
-        </div>
-        <table class="vida-viva-sheet">
+        <table class="${getSheetClass()}">
           <thead>
+            <tr class="vida-viva-turma-row">
+              <td class="turma-cell-orange" colspan="7">${turma.nome}</td>
+            </tr>
             <tr>
-              <th>HORÁRIO</th>
-              <th>AULA</th>
-              ${DIAS.map(d => `<th>${d}</th>`).join("")}
+              <th class="col-horarios">HORÁRIOS</th>
+              <th class="col-aula-head"></th>
+              ${DIAS.map(d => `<th class="col-dia">${d}</th>`).join("")}
             </tr>
           </thead>
           <tbody>${rowsHTML}</tbody>
@@ -1291,8 +1474,8 @@
       if (tp.tipo === "intervalo") {
         rowsHTML += `
           <tr class="row-intervalo">
-            <td class="col-time">${tp.inicio} às ${tp.fim}</td>
-            <td colspan="6">${tp.rotulo}</td>
+            <td class="col-time">${tp.inicio} às<br>${tp.fim}</td>
+            <td class="col-intervalo-bar" colspan="6">${tp.rotulo}</td>
           </tr>
         `;
       } else {
@@ -1306,12 +1489,12 @@
               matches.push(`<span class="cell-subject">${t.nome}</span><span class="cell-teacher">${cell.materia || ""}</span>`);
             }
           });
-          cols += `<td>${matches.length ? matches.join("<hr style='margin:2px 0;border:0;border-top:1px dashed #999;'>") : '<span class="cell-empty">________</span>'}</td>`;
+          cols += `<td>${matches.length ? matches.join("<hr style='margin:2px 0;border:0;border-top:1px solid #000000;'>") : '<span class="cell-empty"></span>'}</td>`;
         }
         rowsHTML += `
           <tr>
-            <td class="col-time">${tp.inicio} às ${tp.fim}</td>
-            <td class="col-label">${tp.rotulo}</td>
+            <td class="col-time">${tp.inicio} às<br>${tp.fim}</td>
+            <td class="col-label">${formatLabelBreak(tp.rotulo)}</td>
             ${cols}
           </tr>
         `;
@@ -1320,16 +1503,15 @@
 
     return `
       <div class="print-sheet-block">
-        <div class="vida-viva-header">
-          <span>HORÁRIO DO PROFESSOR - PADRÃO VIDA VIVA</span>
-          <span>PROFESSOR(A): ${profNome.toUpperCase()}</span>
-        </div>
-        <table class="vida-viva-sheet">
+        <table class="${getSheetClass()}">
           <thead>
+            <tr class="vida-viva-turma-row">
+              <td class="turma-cell-orange" colspan="7">${profNome}</td>
+            </tr>
             <tr>
-              <th>HORÁRIO</th>
-              <th>AULA</th>
-              ${DIAS.map(d => `<th>${d}</th>`).join("")}
+              <th class="col-horarios">HORÁRIOS</th>
+              <th class="col-aula-head"></th>
+              ${DIAS.map(d => `<th class="col-dia">${d}</th>`).join("")}
             </tr>
           </thead>
           <tbody>${rowsHTML}</tbody>
@@ -1535,7 +1717,7 @@
 
   function restoreDefaultData() {
     appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
-    saveData("Exemplo original (9º ano A) restaurado!");
+    saveData("Exemplo da foto (9º ano A) restaurado!");
     refreshAllDropdowns();
     renderTurmaSchedule();
   }
